@@ -116,6 +116,19 @@ ul{list-style:none}
   .list.multi .row{break-inside:avoid}
 }
 
+/* ---------- coming soon price ---------- */
+.price.soon{font-size:12px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:var(--mut);background:var(--soft);padding:4px 11px;border-radius:999px}
+
+/* ---------- floating WhatsApp button ---------- */
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 8px 22px rgba(18,140,70,.38),0 2px 6px rgba(0,0,0,.18);transition:transform .2s,box-shadow .2s;animation:waIn .6s cubic-bezier(.3,1.5,.5,1) 2.5s backwards}
+.wa svg{width:32px;height:32px}
+.wa:hover{transform:scale(1.08);box-shadow:0 12px 28px rgba(18,140,70,.45),0 2px 8px rgba(0,0,0,.2)}
+.wa:active{transform:scale(.95)}
+.wa:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@keyframes waIn{from{transform:scale(0);opacity:0}to{transform:none;opacity:1}}
+.foot{padding-bottom:90px}
+@media (min-width:760px){.wa{right:26px;bottom:26px;width:62px;height:62px}}
+
 /* ---------- reduced motion ---------- */
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}
