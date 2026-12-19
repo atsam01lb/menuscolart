@@ -135,3 +135,7 @@ ul{list-style:none}
   .splash{display:none}
   .js .sec:not(.in) .sec-title,.js .sec:not(.in) .list{opacity:1}
 }
+
+/* ---------- pre-order note ---------- */
+.note{max-width:980px;margin:0 auto 14px;padding:12px 18px;border-radius:14px;background:var(--cs,rgba(93,40,134,.12));color:var(--ink);font-size:14px;line-height:1.5;text-align:center}
+.note strong{display:block;font-size:12px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--c,var(--purple));margin-bottom:2px}
